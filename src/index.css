@@ -22,6 +22,17 @@
 
     body {
         font-family: ubuntu, sans-serif;
+        background-color: var(--color-bg);
+        min-height: 100svh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .sidebar-bg {
+        background-image: url('./assets/images/bg-sidebar-desktop.svg');
+        background-size: cover;
+        background-position: center;
     }
 
     .heading{
